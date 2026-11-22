@@ -1,0 +1,3 @@
+*.egg-info/
+network_scanner.yaml
+.semver-forge.toml
